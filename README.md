@@ -25,4 +25,5 @@ B.Tech in Computer Science and Engineering
 
 ### 🤝 Connect With Me
 - GitHub: https://github.com/naval-data-analyst
-- LinkedIn: Add your LinkedIn URL here
+- LinkedIn: 
+https://www.linkedin.com/in/navalkishor1
