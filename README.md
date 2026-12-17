@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Naval Kishor 👋
 
-<!--
-**naval-data-analyst/naval-data-analyst** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst | B.Tech CSE
 
-Here are some ideas to get you started:
+Welcome to my GitHub Profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am passionate about Data Analytics and transforming raw data into meaningful insights.
+
+### 🛠️ Technical Skills
+- Python
+- SQL
+- Microsoft Excel
+- Power BI
+- Data Analysis
+- Data Visualization
+
+### 🎓 Education
+B.Tech in Computer Science and Engineering
+
+
+### 📊 My Projects
+- Excel Data Analysis
+- SQL Data Analysis
+- Power BI Dashboard
+
+### 🤝 Connect With Me
+- GitHub: https://github.com/naval-data-analyst
+- LinkedIn: Add your LinkedIn URL here
